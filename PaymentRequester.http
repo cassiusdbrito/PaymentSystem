@@ -1,0 +1,6 @@
+@PaymentRequester_HostAddress = http://localhost:5190
+
+GET {{PaymentRequester_HostAddress}}/api/
+Accept: application/json
+
+###
